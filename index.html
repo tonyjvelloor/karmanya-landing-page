@@ -470,9 +470,11 @@ footer a{color:var(--muted)}
 @media (min-width:960px){footer{padding-bottom:40px}}
 
 /* Sticky mobile bar */
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:54px 1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -12px 30px -22px rgba(0,0,0,.35);transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -12px 30px -22px rgba(0,0,0,.35);transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s}
 .sticky.show{transform:none;visibility:visible;transition:transform .25s ease}
-.sticky .btn{min-height:50px;padding:0 10px;font-size:1rem}
+.sticky .btn{min-height:48px;padding:0 8px;font-size:.92rem;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+.sticky .sticky-call{background:#fff;color:var(--forest);border:1.5px solid var(--forest)}
+.sticky .sticky-wa{background:var(--wa);color:#fff;border:1.5px solid var(--wa)}
 @media (min-width:960px){.sticky{display:none}}
 @media (prefers-reduced-motion:reduce){.sticky,.sticky.show{transition:none}.plus{transition:none}}
 </style>
@@ -790,7 +792,7 @@ footer a{color:var(--muted)}
   </div>
 </footer>
 
-<nav class="sticky" id="sticky" aria-label="Quick contact"><a class="btn btn-outline" href="tel:+919819820017" data-loc="sticky" aria-label="Call the clinic"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a><a class="btn btn-primary" href="#book">₹500 consultation</a><a class="btn btn-outline" data-wa data-loc="sticky" href="https://wa.me/919819820017">WhatsApp</a></nav>
+<nav class="sticky" id="sticky" aria-label="Quick contact"><a class="btn btn-outline sticky-call" href="tel:+919819820017" data-loc="sticky" aria-label="Call clinic now"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call Clinic Now</a><a class="btn btn-wa sticky-wa" data-wa data-loc="sticky" href="https://wa.me/919819820017" aria-label="WhatsApp doctor"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp Doctor</a></nav>
 
 <script src="/booking-delivery.js"></script>
 <script>

@@ -47,8 +47,10 @@
 .flow-video-featured{border-color:#caa77d;background:#fcf6ec}
 @media(min-width:1050px){.flow-video-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:700px) and (max-width:1049px){.flow-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.flow-video-card:last-child{grid-column:1/-1;max-width:390px;width:100%;justify-self:center}}
-.consultation-flow .sticky{grid-template-columns:44px minmax(0,1.7fr) minmax(0,1fr);gap:6px}
-.consultation-flow .sticky .btn{font-size:.88rem;padding:0 7px;min-height:48px}
+.consultation-flow .sticky{grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+.consultation-flow .sticky .btn{font-size:.92rem;font-weight:600;padding:0 8px;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+.consultation-flow .sticky .sticky-call{background:#fff;color:var(--forest);border:1.5px solid var(--forest)}
+.consultation-flow .sticky .sticky-wa{background:var(--wa);color:#fff;border:1.5px solid var(--wa)}
 .flow-more{border:1px solid #d9dedc;border-radius:14px;background:#fff;margin-top:14px;overflow:hidden}
 .flow-more>summary{cursor:pointer;padding:19px 20px;font-weight:600;line-height:1.45;color:#253e4b}
 .flow-more[open]>summary{border-bottom:1px solid #d9dedc;background:#f4f6f4}

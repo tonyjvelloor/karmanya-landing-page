@@ -128,7 +128,7 @@ ${visit}
 `)
     .replace(/btn\.textContent = 'Request my slot'/g, "btn.textContent = 'Request a ₹500 consultation'")
     .replace(/Preferred time:/g, 'Visit preference:')
-    .replace(/<nav class="sticky" id="sticky"[\s\S]*?<\/nav>/, '<nav class="sticky" id="sticky" aria-label="Quick contact"><a class="btn btn-outline" href="tel:+919819820017" data-loc="sticky" aria-label="Call the clinic"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a><a class="btn btn-primary" href="#book">₹500 consultation</a><a class="btn btn-outline" data-wa data-loc="sticky" href="https://wa.me/919819820017">WhatsApp</a></nav>');
+    .replace(/<nav class="sticky" id="sticky"[\s\S]*?<\/nav>/, '<nav class="sticky" id="sticky" aria-label="Quick contact"><a class="btn btn-outline sticky-call" href="tel:+919819820017" data-loc="sticky" aria-label="Call clinic now"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call Clinic Now</a><a class="btn btn-wa sticky-wa" data-wa data-loc="sticky" href="https://wa.me/919819820017" aria-label="WhatsApp doctor"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp Doctor</a></nav>');
   if (!html.includes('var preferenceEl =')) html = html.replace(/(document\.getElementById\('donePhone'\)\.textContent = [^\n]+;)/, "$1\n        var preferenceEl = document.getElementById('donePreference');\n        if (preferenceEl) preferenceEl.textContent = slotLabel;");
   html = html.replace('/landing-flow.css?v=1', '/landing-flow.css?v=2');
   // Eventual source rerenders keep the approved flow and anonymous conversion path.
