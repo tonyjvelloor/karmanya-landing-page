@@ -831,8 +831,7 @@ footer a{color:var(--muted)}
     try { fbq('trackSingle', C.metaPixelId, 'Contact', { channel: contactChannel }); } catch (_) {}
     try { if (typeof window.oaiq === 'function') window.oaiq('measure', 'contact', { channel: contactChannel }); } catch (_) {}
     try { gtag('event', isWhatsapp ? 'whatsapp_click' : 'call_click', { send_to: C.ga4Id, link_location: loc }); } catch (_) {}
-    var label = isWhatsapp ? C.adsWhatsappLabel : C.adsCallLabel;
-    try { if (label) gtag('event', 'conversion', { send_to: C.adsId + '/' + label }); } catch (_) {}
+    // Google Ads receives only server-confirmed form submissions. Keep taps in Analytics.
   }
   var leadTracked = {};
   function trackLead(id, method) {
